@@ -1,0 +1,134 @@
+[
+  {
+    "productName": "Ketmon",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "Azizbek",
+      "lastName": "Ikromov",
+      "phone": "+998913244100",
+      "address": "qwafcascasxas",
+      "notes": ""
+    },
+    "totalPrice": "80,000 so'm",
+    "id": 1,
+    "status": "Yangi",
+    "isViewed": true,
+    "date": "2025-07-05",
+    "time": "23:23:45",
+    "createdAt": "2025-07-05T18:23:45.760Z",
+    "updatedAt": "2025-07-05T18:27:33.000Z"
+  },
+  {
+    "productName": "Lapatki",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "Azizbek",
+      "lastName": "Ikromov",
+      "phone": "+998913244100",
+      "address": "edavaxcdascad",
+      "notes": ""
+    },
+    "totalPrice": "120000",
+    "id": 2,
+    "status": "Yangi",
+    "isViewed": true,
+    "date": "2025-07-07",
+    "time": "10:27:54",
+    "createdAt": "2025-07-07T05:27:54.308Z",
+    "updatedAt": "2025-07-07T05:28:51.110Z"
+  },
+  {
+    "productName": "hdrydrjy",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "kyutfu6tftv",
+      "lastName": "kjkhliuuh",
+      "phone": "545456464856",
+      "address": "khgvghvjytf",
+      "notes": "hggu\n"
+    },
+    "totalPrice": "65446848",
+    "id": 3,
+    "status": "Yangi",
+    "isViewed": true,
+    "date": "2025-07-23",
+    "time": "11:49:43",
+    "createdAt": "2025-07-23T06:49:43.932Z",
+    "updatedAt": "2025-09-20T10:55:13.155Z"
+  },
+  {
+    "productName": "Lapatki",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "Akbarjon",
+      "lastName": "Jorayev",
+      "phone": "+998908511226",
+      "address": "Garadok",
+      "notes": ""
+    },
+    "totalPrice": "120000",
+    "id": 4,
+    "status": "Yangi",
+    "isViewed": true,
+    "date": "2025-09-20",
+    "time": "15:52:18",
+    "createdAt": "2025-09-20T10:52:18.806Z",
+    "updatedAt": "2025-09-20T10:54:56.967Z"
+  },
+  {
+    "productName": "Lapatki",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "Davlatbek",
+      "lastName": "gsdashkhkas",
+      "phone": "+998908511226",
+      "address": "hftuayisgudahas",
+      "notes": "liyugjshadbas"
+    },
+    "totalPrice": "120000",
+    "id": 5,
+    "status": "Yangi",
+    "isViewed": true,
+    "date": "2025-09-22",
+    "time": "16:05:22",
+    "createdAt": "2025-09-22T11:05:22.317Z",
+    "updatedAt": "2025-09-22T11:07:27.933Z"
+  },
+  {
+    "productName": "Bolta",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "Bekki",
+      "lastName": "Svoy",
+      "phone": "+998885980025",
+      "address": "Shodlik dom ",
+      "notes": ""
+    },
+    "totalPrice": "200000",
+    "id": 6,
+    "status": "Yangi",
+    "isViewed": true,
+    "date": "2026-06-06",
+    "time": "15:58:52",
+    "createdAt": "2026-06-06T10:58:52.588Z",
+    "updatedAt": "2026-06-06T11:01:05.422Z"
+  },
+  {
+    "productName": "O'roq",
+    "quantity": 1,
+    "customerInfo": {
+      "firstName": "Ali",
+      "lastName": "Val",
+      "phone": "+998123456789",
+      "address": "Uchkoprik Jalayer",
+      "notes": "menga sifatlisidan jonating"
+    },
+    "totalPrice": "50000",
+    "id": 7,
+    "status": "Yangi",
+    "isViewed": false,
+    "date": "2026-06-06",
+    "time": "16:04:36",
+    "createdAt": "2026-06-06T11:04:36.045Z"
+  }
+]

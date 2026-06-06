@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Lapatki",
+    "description": "asdkhgsabiydshdahu",
+    "images": [
+      "/uploads/1751740737489_qxmabr9ga5.webp"
+    ],
+    "price": "120000",
+    "category": "Bog'dorchilik",
+    "stock": 7,
+    "id": 1,
+    "createdAt": "2025-07-05T18:39:01.295Z"
+  },
+  {
+    "name": "Toshqaychi",
+    "description": "asdkhgsabiydshdahu",
+    "images": [
+      "/uploads/1751866120239_cgd4cik7kkn.jpg"
+    ],
+    "price": "12331",
+    "category": "Boltalar",
+    "stock": 1231,
+    "id": 2,
+    "createdAt": "2025-07-07T05:28:43.904Z"
+  },
+  {
+    "name": "hdrydrjy",
+    "description": ".kutiutfugvut",
+    "images": [
+      "/uploads/1753253332221_qsmzmszvm5a.jpg"
+    ],
+    "price": "65446848",
+    "category": "Boltalar",
+    "stock": 321,
+    "id": 3,
+    "createdAt": "2025-07-23T06:48:57.585Z"
+  },
+  {
+    "name": "Bolta",
+    "description": "qassobchilik uchun bolta",
+    "images": [
+      "/uploads/1758365788698_71r0hn0f8u6.jpg"
+    ],
+    "price": "200000",
+    "category": "Boltalar",
+    "stock": 56,
+    "id": 4,
+    "createdAt": "2025-09-20T10:56:32.971Z"
+  },
+  {
+    "name": "O'roq",
+    "description": "relsdan yasalgan oroq",
+    "images": [
+      "/uploads/1780743766690_1kv9yi8ebql.jpg"
+    ],
+    "price": "50000",
+    "category": "Bog'dorchilik",
+    "stock": 24,
+    "id": 5,
+    "createdAt": "2026-06-06T11:02:57.639Z"
+  }
+]
